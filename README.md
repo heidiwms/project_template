@@ -4,7 +4,7 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** Predicting Fatalities from Cardiac Arrest Using Prehospital Emergency Medicine Data
+- **Project title:** Predicting Return of Spontaneous Circulation Following Cardiac Arrest Using Prehospital Emergency Medicine Data​
 - **Team members:** Nithya Gopal, Jacob Khaykin, Heidi Williams 
 - **Repository URL:** (https://github.com/heidiwms/project_template)
 
