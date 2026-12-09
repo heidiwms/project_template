@@ -6,7 +6,7 @@ Fork this repository once for your team and use the fork as the single record of
 
 - **Project title:** Predicting Fatalities from Cardiac Arrest Using Prehospital Emergency Medicine Data
 - **Team members:** Nithya Gopal, Jacob Khaykin, Heidi Williams 
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Repository URL:** (https://github.com/heidiwms/project_template)
 
 ## Repository structure
 
